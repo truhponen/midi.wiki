@@ -23,7 +23,7 @@ Change change pattern of tracks with click of a button.
 Relevant section starts from page 89.
 Based on "(3-5) SYSTEM EXCLUSIVE MESSAGES / (3-5-2) PARAMETER CHANGE / (3-5-2-1) NATIVE PARAMETER CHANGE, MODE CHANGE"
 
-I focus to hex-numbers as CubeSuite custom Midi setup uses those
+Values are hex-numbers which are used in CubeSuite custom Midi setup
 
 * Exclusive status: F0
 * YAMAHA ID: 43
