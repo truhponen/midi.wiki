@@ -23,22 +23,44 @@ Change change pattern of tracks with click of a button.
 Relevant section starts from page 89.
 Based on "(3-5) SYSTEM EXCLUSIVE MESSAGES / (3-5-2) PARAMETER CHANGE / (3-5-2-1) NATIVE PARAMETER CHANGE, MODE CHANGE"
 
-Values are hex-numbers which are used in CubeSuite custom Midi setup
+Values are hex-numbers which are used in CubeSuite custom Midi setup. Decimal numbers in brackets.
 
-* Exclusive status: F0
-* YAMAHA ID: 43
-* Device Number: 10
+* Exclusive status: F0 (240)
+* YAMAHA ID: 43 (67)
+* Device Number: 10 (16)
     * I just replaced "n" with "0" not sure if correct but works in this case
-* Group ID High: 7F
-* Group ID Low: 1C
-* Model ID: 0C
-* Address High: 30
+* Group ID High: 7F (127)
+* Group ID Low: 1C (28)
+* Model ID: 0C (12)
+* Address High: 30 (48)
     * Page 93, Parameter block "Project Track"
-* Address Mid: 50, 51 ... 5A
+* Address Mid: 50, 51 ... 5A (80-90)
     * Page 93, Parameter block "Project Track"
     * Replace "p" with track number (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A)
-* Address Low: 0F
+* Address Low: 0F (15)
     * Page 108
-* Data: 00, 01... 05
+* Data: 00, 01... 05 (0-5)
     * Page 108, Parameter name " Pattern Select
-* End of Exclusive: F7 
+* End of Exclusive: F7 (247)
+
+For example, Midi command to change 1st track's ("KICK", based on page 2) patter to 1st... 
+
+```
+F0 43 10 7F 1C 0C 30 50 0F 00 F7
+```
+
+Another example, Midi command to change 3rd track's ("CLAP", based on page 2) patter to 2nd... 
+
+```
+F0 43 10 7F 1C 0C 30 52 0F 01 F7
+```
+
+Changing multiple patterns at the same time (CubeSuite or MIDI standard has some kind of limitation)
+
+```
+F0 43 10 7F 1C 0C 30 50 0F 00 F7
+F0 43 10 7F 1C 0C 30 51 0F 00 F7
+F0 43 10 7F 1C 0C 30 52 0F 00 F7
+F0 43 10 7F 1C 0C 30 53 0F 00 F7
+F0 43 10 7F 1C 0C 30 54 0F 00 F7 
+```
