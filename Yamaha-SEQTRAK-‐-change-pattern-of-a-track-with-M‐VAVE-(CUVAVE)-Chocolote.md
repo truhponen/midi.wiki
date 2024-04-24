@@ -13,9 +13,32 @@ Change change pattern of tracks with click of a button.
 
 ### Steps
 
-1. Download CubeSuite (suspicious site): http://www.cuvave.com/appdownload
-2. Download SEQTRAK's Data list https://europe.yamaha.com/en/products/contents/music_production/downloads/manuals/index.html?l=en&c=music_production&k=seqtrak+data+list
+1. Download CubeSuite [from M-VAVE's (very suspicious) web page](http://www.cuvave.com/appdownload)
+2. Download SEQTRAK's Data list [from Yamaha's web page](https://europe.yamaha.com/en/products/contents/music_production/downloads/manuals/index.html?l=en&c=music_production&k=seqtrak+data+list)
 3. Define custom Midi code to change patterns (detailed instructions below)
-4. Update M-VAVE (CUVAVE) Chocolote using CubeSuite
+4. Update M-VAVE (CUVAVE) Chocolote using CubeSuite (detailed instructions below)
 
-Instructions to define custom Midi code to change patterns
+### Instructions to define custom Midi code to change patterns
+
+Relevant section starts from page 89.
+Based on "(3-5) SYSTEM EXCLUSIVE MESSAGES / (3-5-2) PARAMETER CHANGE / (3-5-2-1) NATIVE PARAMETER CHANGE, MODE CHANGE"
+
+I focus to hex-numbers as CubeSuite custom Midi setup uses those
+
+* Exclusive status: F0
+* YAMAHA ID: 43
+* Device Number: 10
+    * I just replaced "n" with "0" not sure if correct but works in this case
+* Group ID High: 7F
+* Group ID Low: 1C
+* Model ID: 0C
+* Address High: 30
+    * Page 93, Parameter block "Project Track"
+* Address Mid: 50, 51 ... 5A
+    * Page 93, Parameter block "Project Track"
+    * Replace "p" with track number (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A)
+* Address Low: 0F
+    * Page 108
+* Data: 00, 01... 05
+    * Page 108, Parameter name " Pattern Select
+* End of Exclusive: F7 
