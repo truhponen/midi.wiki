@@ -43,13 +43,13 @@ Values are hex-numbers which are used in CubeSuite custom Midi setup. Decimal nu
     * Page 108, Parameter name " Pattern Select
 * End of Exclusive: F7 (247)
 
-For example, Midi command to change 1st track's ("KICK", based on page 2) patter to 1st... 
+For example, Midi command to change 1st / "KICK" track's (page 2) pattern to 1st... 
 
 ```
 F0 43 10 7F 1C 0C 30 50 0F 00 F7
 ```
 
-Another example, Midi command to change 3rd track's ("CLAP", based on page 2) patter to 2nd... 
+Another example, Midi command to change 3rd / "CLAP" track's (page 2) pattern to 2nd... 
 
 ```
 F0 43 10 7F 1C 0C 30 52 0F 01 F7
@@ -64,3 +64,5 @@ F0 43 10 7F 1C 0C 30 52 0F 00 F7
 F0 43 10 7F 1C 0C 30 53 0F 00 F7
 F0 43 10 7F 1C 0C 30 54 0F 00 F7 
 ```
+
+### Instructions to update M-VAVE (CUVAVE) Chocolote using CubeSuite
