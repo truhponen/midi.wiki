@@ -9,7 +9,7 @@ My kid plays flute and accompanies himself with SEQTRAK. Due to nature of flute 
 
 ### Goal
 
-Change change pattern of tracks with click of a button.
+Change a pattern of channels ("Tracks") with click of a button.
 
 ### Plan
 
@@ -19,7 +19,7 @@ Send custom midi message from M-VAVE (CUVAVE) Chocolate to Yamaha Seqtrak.
 
 1. Download CubeSuite [from M-VAVE's (very suspicious) web page](http://www.cuvave.com/appdownload)
 2. Download SEQTRAK's Data list [from Yamaha's web page](https://europe.yamaha.com/en/products/contents/music_production/downloads/manuals/index.html?l=en&c=music_production&k=seqtrak+data+list)
-3. Define custom Midi code to change patterns (detailed instructions below)
+3. Define custom Midi code to change patterns of a channel (detailed instructions below)
 4. Update M-VAVE (CUVAVE) Chocolote using CubeSuite (detailed instructions below)
 
 ## Instructions to define custom Midi code to change patterns
@@ -39,7 +39,7 @@ Basic values for customer are on page 89 in section "(3-5) SYSTEM EXCLUSIVE MESS
     * Page 93, Parameter block "Project Track"
 * Address Mid: 50, 51 ... 5A (80-90)
     * Page 93, Parameter block "Project Track"
-    * Replace "p" with track number (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A)
+    * Replace "p" with channel number (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A)
 * Address Low: 0F (15)
     * Page 108, Parameter name "Pattern Select"
 * Data: 00, 01... 05 (0-5)
@@ -48,7 +48,7 @@ Basic values for customer are on page 89 in section "(3-5) SYSTEM EXCLUSIVE MESS
 
 ### Examples
 
-Channel sequence and names are listed on page 2 of SEQTRAL's Data list (just remember that "0" is the 1st number)
+Channel sequence and track names are listed on page 2 of SEQTRAL's Data list (just remember that "0" is the 1st number)
 
 For example, Midi command to change 1st ("KICK") track's pattern to 1st pattern... 
 
