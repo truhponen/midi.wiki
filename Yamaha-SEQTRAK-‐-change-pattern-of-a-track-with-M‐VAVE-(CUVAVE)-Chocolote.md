@@ -7,11 +7,11 @@ This documentation is about ...
 
 My kid plays flute and accompanies himself with SEQTRAK. Due to nature of flute it is not possible to change patterns by hand.
 
-## Goal
+### Goal
 
 Change change pattern of tracks with click of a button.
 
-## Plan
+### Plan
 
 Send custom midi message from M-VAVE (CUVAVE) Chocolate to Yamaha Seqtrak.
 
