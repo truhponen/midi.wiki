@@ -46,7 +46,7 @@ Basic values are from section "(3-5) SYSTEM EXCLUSIVE MESSAGES / (3-5-2) PARAMET
     * Page 108, Parameter name "Pattern Select"
 * End of Exclusive: F7 (247)
 
-### Examples### 
+### Examples
 
 Channel sequence and names are listed on page 2 of SEQTRAL's Data list (just remember that "0" is the 1st number)
 
