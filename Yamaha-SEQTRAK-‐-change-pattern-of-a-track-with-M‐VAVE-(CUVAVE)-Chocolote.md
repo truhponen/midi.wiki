@@ -5,7 +5,7 @@ This documentation is about ...
 
 ### Background
 
-My plays flute and accompanies himself with SEQTRAK. Due to nature if flute it is not possible to change patterns by hand.
+My kid plays flute and accompanies himself with SEQTRAK. Due to nature if flute it is not possible to change patterns by hand.
 
 ### Goal
 
