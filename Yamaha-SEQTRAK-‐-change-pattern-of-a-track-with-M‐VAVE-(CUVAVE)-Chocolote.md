@@ -15,7 +15,7 @@ Change change pattern of tracks with click of a button.
 
 Send custom midi message from M-VAVE (CUVAVE) Chocolate to Yamaha Seqtrak.
 
-## Steps
+### Steps
 
 1. Download CubeSuite [from M-VAVE's (very suspicious) web page](http://www.cuvave.com/appdownload)
 2. Download SEQTRAK's Data list [from Yamaha's web page](https://europe.yamaha.com/en/products/contents/music_production/downloads/manuals/index.html?l=en&c=music_production&k=seqtrak+data+list)
