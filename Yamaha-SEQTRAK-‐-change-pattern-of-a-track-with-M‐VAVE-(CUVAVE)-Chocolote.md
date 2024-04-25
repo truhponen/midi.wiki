@@ -3,8 +3,6 @@ This documentation is about ...
 * [Yamaha SEQTRAK](https://europe.yamaha.com/en/products/music_production/music-production-studios/seqtrak/index.html)
 * [M-VAVE (CUVAVE) Chocolate](http://www.cuvave.com/productinfo/724103.html)
 
-<a href=https://europe.yamaha.com/en/products/music_production/music-production-studios/seqtrak/index.html target="_blank">Yamaha SEQTRAK</a>
-
 ### Background
 
 My kid plays flute and accompanies himself with SEQTRAK. Due to nature of flute it is not possible to change patterns by hand.
