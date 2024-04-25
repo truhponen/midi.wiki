@@ -1,6 +1,6 @@
 This documentation is about ...
 
-* <a href=https://europe.yamaha.com/en/products/music_production/music-production-studios/seqtrak/index.html target="_blank">Yamaha SEQTRAK</a>
+* [Yamaha SEQTRAK](https://europe.yamaha.com/en/products/music_production/music-production-studios/seqtrak/index.html)
 * [M-VAVE (CUVAVE) Chocolate](http://www.cuvave.com/productinfo/724103.html)
 
 <a href=https://europe.yamaha.com/en/products/music_production/music-production-studios/seqtrak/index.html target="_blank">Yamaha SEQTRAK</a>
