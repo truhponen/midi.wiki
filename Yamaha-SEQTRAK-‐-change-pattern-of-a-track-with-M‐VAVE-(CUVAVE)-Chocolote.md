@@ -1,15 +1,19 @@
 This documentation is about ...
 
 * Yamaha SEQTRAK: https://europe.yamaha.com/en/products/music_production/music-production-studios/seqtrak/index.html
-* M-VAVE (CUVAVE) Chocolote: http://www.cuvave.com/productinfo/724103.html 
+* M-VAVE (CUVAVE) Chocolate: http://www.cuvave.com/productinfo/724103.html 
 
 ### Background
 
-My kid plays flute and accompanies himself with SEQTRAK. Due to nature if flute it is not possible to change patterns by hand.
+My kid plays flute and accompanies himself with SEQTRAK. Due to nature of flute it is not possible to change patterns by hand.
 
 ### Goal
 
 Change change pattern of tracks with click of a button.
+
+### Plan
+
+Send custom midi message from M-VAVE (CUVAVE) Chocolate to Yamaha Seqtrak.
 
 ### Steps
 
@@ -20,10 +24,9 @@ Change change pattern of tracks with click of a button.
 
 ### Instructions to define custom Midi code to change patterns
 
-Relevant section starts from page 89.
-Based on "(3-5) SYSTEM EXCLUSIVE MESSAGES / (3-5-2) PARAMETER CHANGE / (3-5-2-1) NATIVE PARAMETER CHANGE, MODE CHANGE"
+All necessary information to define customer Midi code to change patterns is in SEQTRAL's Data list. 
 
-Values are hex-numbers which are used in CubeSuite custom Midi setup. Decimal numbers in brackets.
+Basic values are from section "(3-5) SYSTEM EXCLUSIVE MESSAGES / (3-5-2) PARAMETER CHANGE / (3-5-2-1) NATIVE PARAMETER CHANGE, MODE CHANGE" on page 89. Address and data values are from different parts of documentation. Values are hex-numbers which are used in CubeSuite custom Midi setup. Decimal numbers in brackets.
 
 * Exclusive status: F0 (240)
 * YAMAHA ID: 43 (67)
@@ -38,18 +41,20 @@ Values are hex-numbers which are used in CubeSuite custom Midi setup. Decimal nu
     * Page 93, Parameter block "Project Track"
     * Replace "p" with track number (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A)
 * Address Low: 0F (15)
-    * Page 108
+    * Page 108, Parameter name "Pattern Select"
 * Data: 00, 01... 05 (0-5)
-    * Page 108, Parameter name " Pattern Select
+    * Page 108, Parameter name "Pattern Select"
 * End of Exclusive: F7 (247)
 
-For example, Midi command to change 1st / "KICK" track's (page 2) pattern to 1st... 
+Channel sequence and names are listed on page 2 of SEQTRAL's Data list (just remember that "0" is the 1st number)
+
+For example, Midi command to change 1st ("KICK") track's pattern to 1st pattern... 
 
 ```
 F0 43 10 7F 1C 0C 30 50 0F 00 F7
 ```
 
-Another example, Midi command to change 3rd / "CLAP" track's (page 2) pattern to 2nd... 
+Another example, Midi command to change 3rd (CLAP") track's (page 2) pattern to 2nd... 
 
 ```
 F0 43 10 7F 1C 0C 30 52 0F 01 F7
