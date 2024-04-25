@@ -3,26 +3,26 @@ This documentation is about ...
 * [Yamaha SEQTRAK](https://europe.yamaha.com/en/products/music_production/music-production-studios/seqtrak/index.html)
 * [M-VAVE (CUVAVE) Chocolate](http://www.cuvave.com/productinfo/724103.html)
 
-### Background
+## Background
 
 My kid plays flute and accompanies himself with SEQTRAK. Due to nature of flute it is not possible to change patterns by hand.
 
-### Goal
+## Goal
 
 Change change pattern of tracks with click of a button.
 
-### Plan
+## Plan
 
 Send custom midi message from M-VAVE (CUVAVE) Chocolate to Yamaha Seqtrak.
 
-### Steps
+## Steps
 
 1. Download CubeSuite [from M-VAVE's (very suspicious) web page](http://www.cuvave.com/appdownload)
 2. Download SEQTRAK's Data list [from Yamaha's web page](https://europe.yamaha.com/en/products/contents/music_production/downloads/manuals/index.html?l=en&c=music_production&k=seqtrak+data+list)
 3. Define custom Midi code to change patterns (detailed instructions below)
 4. Update M-VAVE (CUVAVE) Chocolote using CubeSuite (detailed instructions below)
 
-### Instructions to define custom Midi code to change patterns
+## Instructions to define custom Midi code to change patterns
 
 All necessary information to define customer Midi code to change patterns is in SEQTRAL's Data list. 
 
@@ -45,6 +45,8 @@ Basic values are from section "(3-5) SYSTEM EXCLUSIVE MESSAGES / (3-5-2) PARAMET
 * Data: 00, 01... 05 (0-5)
     * Page 108, Parameter name "Pattern Select"
 * End of Exclusive: F7 (247)
+
+### Examples### 
 
 Channel sequence and names are listed on page 2 of SEQTRAL's Data list (just remember that "0" is the 1st number)
 
