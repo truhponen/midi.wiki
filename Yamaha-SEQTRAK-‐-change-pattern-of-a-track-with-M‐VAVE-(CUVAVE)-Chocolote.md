@@ -1,7 +1,7 @@
 This documentation is about ...
 
-* [Yamaha SEQTRAK](https://europe.yamaha.com/en/products/music_production/music-production-studios/seqtrak/index.html, target="_blank")
-* [M-VAVE (CUVAVE) Chocolate](http://www.cuvave.com/productinfo/724103.html target="_blank")
+* [Yamaha SEQTRAK](https://europe.yamaha.com/en/products/music_production/music-production-studios/seqtrak/index.html)
+* [M-VAVE (CUVAVE) Chocolate](http://www.cuvave.com/productinfo/724103.html)
 
 
 
@@ -19,8 +19,8 @@ Send custom midi message from M-VAVE (CUVAVE) Chocolate to Yamaha Seqtrak.
 
 ### Steps
 
-1. Download CubeSuite [from M-VAVE's (very suspicious) web page](http://www.cuvave.com/appdownload target="_blank")
-2. Download SEQTRAK's Data list [from Yamaha's web page](https://europe.yamaha.com/en/products/contents/music_production/downloads/manuals/index.html?l=en&c=music_production&k=seqtrak+data+list target="_blank")
+1. Download CubeSuite [from M-VAVE's (very suspicious) web page](http://www.cuvave.com/appdownload)
+2. Download SEQTRAK's Data list [from Yamaha's web page](https://europe.yamaha.com/en/products/contents/music_production/downloads/manuals/index.html?l=en&c=music_production&k=seqtrak+data+list)
 3. Define custom Midi code to change patterns (detailed instructions below)
 4. Update M-VAVE (CUVAVE) Chocolote using CubeSuite (detailed instructions below)
 
