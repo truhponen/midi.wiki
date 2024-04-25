@@ -26,7 +26,7 @@ Send custom midi message from M-VAVE (CUVAVE) Chocolate to Yamaha Seqtrak.
 
 All necessary information to define customer Midi code to change patterns is in SEQTRAL's Data list. 
 
-Basic values are from section "(3-5) SYSTEM EXCLUSIVE MESSAGES / (3-5-2) PARAMETER CHANGE / (3-5-2-1) NATIVE PARAMETER CHANGE, MODE CHANGE" on page 89. Address and data values are from different parts of documentation. Values are hex-numbers which are used in CubeSuite custom Midi setup. Decimal numbers in brackets.
+Basic values for customer are on page 89 in section "(3-5) SYSTEM EXCLUSIVE MESSAGES / (3-5-2) PARAMETER CHANGE / (3-5-2-1) NATIVE PARAMETER CHANGE, MODE CHANGE". Address and data values are from different parts of documentation (mentioned below). Values are hex-numbers which are used in CubeSuite custom Midi setup. Decimal numbers in brackets.
 
 * Exclusive status: F0 (240)
 * YAMAHA ID: 43 (67)
