@@ -1,7 +1,9 @@
 This documentation is about ...
 
-* [Yamaha SEQTRAK](https://europe.yamaha.com/en/products/music_production/music-production-studios/seqtrak/index.html target="_blank")
+* [Yamaha SEQTRAK](https://europe.yamaha.com/en/products/music_production/music-production-studios/seqtrak/index.html, target="_blank")
 * [M-VAVE (CUVAVE) Chocolate](http://www.cuvave.com/productinfo/724103.html target="_blank")
+
+
 
 ### Background
 
